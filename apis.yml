@@ -1,8 +1,17 @@
 aid: locusrobotics
 name: Locusrobotics
-description: 'Locusrobotics is a company surfaced as a portfolio company of bond-capital and added to
-  the API Evangelist network as a stub for enrichment. Sector: robotics. This profile is a lead awaiting
-  the enrichment pipeline.'
+description: >-
+  Locus Robotics is a warehouse automation company that builds autonomous mobile
+  robots (AMRs) and the LocusONE platform, a data-science-driven system for
+  enterprise-wide AMR deployments and warehouse performance management. Its fleet
+  (Locus Array, Origin, and Vector robots) plus integrated software supports
+  robots-to-goods and autonomous fulfillment across 3PL, retail, healthcare, and
+  industrial operations. LocusONE integrates with leading WMS platforms through
+  the LocusConnect middleware, a REST API secured with OAuth 2.0 and documented
+  as OpenAPI 2.0 via SwaggerUI; API access is provisioned per customer rather than
+  published as an open developer program. Locus Robotics is backed by Bond Capital
+  and maintains an active open-source presence in the ROS (Robot Operating System)
+  ecosystem on GitHub.
 url: https://raw.githubusercontent.com/api-evangelist/locusrobotics/refs/heads/main/apis.yml
 x-type: company
 x-source: vc-portfolio
@@ -10,12 +19,29 @@ x-backed-by:
 - bond-capital
 x-tier: stub
 x-tier-reason: portfolio-lead
+accessModel:
+  pricing: unknown
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Unknown
+  confidence: low
+  source: []
+  generated: '2026-07-22'
+  method: derived
+image: https://locusrobotics.com/wp-content/themes/hello-theme-child/dist/assets/img/hero-banner-homepage/blue-bin.png
 specificationVersion: '0.20'
 created: '2026-07-17'
-modified: '2026-07-17'
+modified: '2026-07-20'
 tags:
 - Company
 - Robotics
+- Warehouse Automation
+- Autonomous Mobile Robots
+- Fulfillment
+- Supply Chain
+- Logistics
 apis: []
 maintainers:
 - FN: Kin Lane
@@ -25,3 +51,22 @@ maintainers:
 common:
 - type: Website
   url: https://locusrobotics.com
+- type: GitHubOrganization
+  url: https://github.com/locusrobotics
+- type: Blog
+  url: https://locusrobotics.com/blog
+- type: Support
+  url: https://locusrobotics.com/support
+- type: Integrations
+  url: https://locusrobotics.com/locusone/automated-warehouse-software/integrations
+- type: LLMsTxt
+  url: llms/locusrobotics-llms.txt
+- type: WellKnown
+  url: well-known/locusrobotics-well-known.yml
+- type: DomainSecurity
+  url: security/locusrobotics-domain-security.yml
+x-enrichment:
+  date: '2026-07-20'
+  status: enriched
+  artifacts_added: 3
+  pass: local-v1
